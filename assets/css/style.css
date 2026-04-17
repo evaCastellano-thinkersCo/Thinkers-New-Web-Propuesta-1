@@ -58,18 +58,25 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
 :root {
     /* --body-font-family: "Montserrat", sans-serif;
     --heading-font-family: "Montserrat", sans-serif; */
-    --body-font-family: "Plus Jakarta Sans", sans-serif;
-    --heading-font-family: "Plus Jakarta Sans", sans-serif;
+    /* --body-font-family: "Plus Jakarta Sans", sans-serif;
+    --heading-font-family: "Plus Jakarta Sans", sans-serif; */
+    /* font-family: "DM Sans", sans-serif; */
+    --body-font-family: "DM Sans", sans-serif;
+    --heading-font-family: "DM Sans", sans-serif;
     --accent-color: #F79837;
+    --accent-color2: #F7C137;
     --body-color: #6E7681;
     --heading-color: #131416;
     --primary-color: #6E7681;
     --cr_banner-color: #f4f4f4;
     --border-color: #c1c1c1;
-    --common-color-white: #F5F7FA;
+    --common-color-white: #EEEEEE;
+    /* --common-color-white: #F5F7FA; */
     --common-color-black: #131416;
     --drak-color: #ffffff;
 
@@ -195,6 +202,7 @@
  */
 * {
     font-family: var(--body-font-family);
+    font-weight: 400;
     /* background-color: var(--common-color-white); */
 }
 
@@ -413,11 +421,11 @@ textarea {
     height: fit-content;
 }
 
-#estado{
+#estado {
     padding-left: 20px;
 }
 
-.error{
+.error {
     color: red;
 }
 
@@ -2661,24 +2669,24 @@ label {
 /* Cambiar estilo de las flechas del input tipo text */
 input[type=number]::-webkit-inner-spin-button,
 input[type=number]::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+    -webkit-appearance: none;
+    margin: 0;
 }
 
 
 /* INPUTS AUTOFILL */
 /* modo oscuro */
 .dark input:-webkit-autofill {
-  -webkit-box-shadow: 0 0 0 1000px var(--common-color-white) inset;
-  -webkit-text-fill-color: var(--body-color);
-  transition: background-color 5000s ease-in-out 0s;
+    -webkit-box-shadow: 0 0 0 1000px var(--common-color-white) inset;
+    -webkit-text-fill-color: var(--body-color);
+    transition: background-color 5000s ease-in-out 0s;
 }
 
 /* modo claro */
 input:-webkit-autofill {
-  -webkit-box-shadow: 0 0 0 1000px rgb(255,255,255) inset;
-  -webkit-text-fill-color: var(--body-color);
-  transition: background-color 5000s ease-in-out 0s;
+    -webkit-box-shadow: 0 0 0 1000px rgb(255, 255, 255) inset;
+    -webkit-text-fill-color: var(--body-color);
+    transition: background-color 5000s ease-in-out 0s;
 }
 
 .cs_field_group .cs_input_field::-moz-placeholder {
@@ -3646,6 +3654,27 @@ input:-webkit-autofill {
 .cs_site_header.cs_style1.cs_sticky-active {
     background-color: var(--gray-00);
     box-shadow: none;
+}
+
+.cs_site_header.cs_style1 .cs_nav {
+    display: none !important;
+}
+
+.cs_site_header.cs_style1 .cs_main_header_right {
+    justify-content: flex-end;
+}
+
+@media screen and (max-width: 1199px) {
+
+    .cs_toolbox,
+    .cs_side_header {
+        display: block !important;
+    }
+
+    .cs_toolbox {
+        margin-right: 0;
+        margin-left: 0;
+    }
 }
 
 .cs_site_header.cs_style1 .cs_icon_btn {
@@ -5094,12 +5123,12 @@ input:-webkit-autofill {
     background-color: rgba(255, 255, 255, 0.45);
 }
 
-/* FIXME: overlay blanco encima de la imagen de hero */
+/* FIXME: overlay encima de la imagen de hero */
 .cs_hero.cs_style2 .cs_hero_bg::after {
     content: "";
     position: absolute;
     inset: 0;
-    background-color: rgba(255, 255, 255, 0.45);
+    background-image: url(/assets/img/Overlay.png);
 }
 
 .cs_hero.cs_style1 .cs_hero_bg.cs_hero_bg_full_width {
@@ -5154,7 +5183,7 @@ input:-webkit-autofill {
 /* satart hero 2 */
 
 .cs_hero.cs_style2 {
-    min-height: calc(100vh + 160px);
+    min-height: 100vh;
     position: relative;
     display: flex;
     align-items: center;
@@ -5175,19 +5204,28 @@ input:-webkit-autofill {
     z-index: 6;
 }
 
+.cs_hero_title h1 {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
 .cs_hero.cs_style2 .cs_hero_text .cs_hero_subtitle {
     padding-right: 10%;
     display: flex;
+    justify-content: flex-end;
     align-items: flex-start;
     gap: 120px;
+    height: 300px;
+    padding: 0;
+    align-items: flex-end;
 }
 
-.cs_hero.cs_style2 .cs_hero_text .cs_hero_subtitle > .anim_subtext {
+.cs_hero.cs_style2 .cs_hero_text .cs_hero_subtitle>.anim_subtext {
     flex: 1 1 720px;
     max-width: 820px;
 }
 
-.cs_hero.cs_style2 .cs_hero_text .cs_hero_subtitle > .cs_section_heading_right {
+.cs_hero.cs_style2 .cs_hero_text .cs_hero_subtitle>.cs_section_heading_right {
     flex: 0 0 auto;
 }
 
@@ -5199,11 +5237,12 @@ input:-webkit-autofill {
 }
 
 .cs_hero.cs_style2 .cs_hero_text .cs_hero_title.cs_hero_title_lg {
-    color: var(--common-color-black);
+    color: var(--common-color-white);
 }
 
 .cs_hero.cs_style2 .cs_hero_title.cs_hero_title_lg {
-    font-size: 100px; /* 
+    font-size: 100px;
+    /* 
     FIXME:
     Aqui se cambia el tamaño de texto del h1 del nuevo hero */
     font-weight: 900;
@@ -5444,7 +5483,8 @@ input:-webkit-autofill {
     margin-left: 0;
     display: inline-block;
     white-space: nowrap;
-    border-radius: 24px;
+    /* border-radius: 24px; */
+    border-radius: 0;
     transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, padding-right 0.3s ease;
     margin: 1rem;
     border: 0;
@@ -5459,14 +5499,15 @@ input:-webkit-autofill {
 }
 
 /* Primario */
-.btn_primary, .btn_primary:focus {
+.btn_primary,
+.btn_primary:focus {
     background-color: var(--default-btn-primary);
-    color: var(--btn-primary-color);
+    color: var(--gray-500);
 }
 
 .btn_primary:hover {
     background-color: var(--hover-btn-primary);
-    color: var(--btn-primary-color);
+    color: var(--gray-500);
 }
 
 
@@ -5476,6 +5517,29 @@ input:-webkit-autofill {
 }
 
 .btn_primary:disabled {
+    background-color: var(--gray-300);
+    color: var(--common-color-white);
+}
+
+/* Primario 2 */
+.btn_primary2,
+.btn_primary2:focus {
+    background-color: var(--accent-color2);
+    color: var(--gray-500);
+}
+
+.btn_primary2:hover {
+    background-color: var(--hover-btn-primary);
+    color: var(--gray-500);
+}
+
+
+.btn_primary2:active {
+    background-color: var(--active-btn-primary);
+    color: var(--btn-primary-color);
+}
+
+.btn_primary2:disabled {
     background-color: var(--gray-300);
     color: var(--common-color-white);
 }
@@ -5545,11 +5609,15 @@ input:-webkit-autofill {
 }
 
 /*  */
-
+/* 
 
 a {
     color: var(--common-color-black);
 }
+
+.dark a{
+    color: var(--common-color-black);
+} */
 
 a:hover {
     color: var(--accent-color);
@@ -5558,6 +5626,7 @@ a:hover {
 .btn svg {
     margin-left: 8px;
     transition: margin-left 0.3s ease;
+    color: #2A3138;
 }
 
 .btn:hover svg {
@@ -5714,10 +5783,13 @@ a:hover {
         gap: 20px;
     }
 
-    .cs_hero.cs_style2 .cs_hero_text .cs_hero_subtitle > .anim_subtext,
-    .cs_hero.cs_style2 .cs_hero_text .cs_hero_subtitle > .cs_section_heading_right {
+
+    .cs_hero.cs_style2 .cs_hero_text .cs_hero_subtitle>.anim_subtext,
+    .cs_hero.cs_style2 .cs_hero_text .cs_hero_subtitle>.cs_section_heading_right {
         flex: 1 1 100%;
         max-width: 100%;
+        justify-content: flex-end;
+        align-items: flex-end;
     }
 
     .cs_hero.cs_style2 .cs_hero_text .cs_hero_subtitle cs_hero_text .cs_hero_mini_details {
@@ -5760,7 +5832,7 @@ a:hover {
 @media screen and (max-width: 991px) {
     .cs_hero.cs_style3.cs_bg_color .cs_hero_text .cs_hero_title {
         font-size: 45px;
-        line-height: 20px;
+        /* line-height: 20px; */
     }
 
     .cs_hero.cs_style3.cs_bg_color .cs_hero_text .cs_hero_subTitle {
@@ -6441,9 +6513,9 @@ a:hover {
 
 .cs_post.cs_style_1 .cs_post_thumb img {
     width: 100%;
-} 
+}
 
-.post_logo{
+.post_logo {
     width: 70%;
 }
 
@@ -6479,15 +6551,15 @@ a:hover {
 }
 
 .cs_featured_case_link:hover {
-background-color: var(--gray-200);
+    background-color: var(--gray-200);
 }
 
 .cs_featured_case_link:active {
-background-color: var(--gray-300);
+    background-color: var(--gray-300);
 }
 
 @media screen and (max-width: 991px) {
-.cs_featured_case_item {
+    .cs_featured_case_item {
         flex: 0 0 calc((100% - 16px) / 2);
     }
 }
@@ -7323,6 +7395,7 @@ background-color: var(--gray-300);
     font-weight: 400;
     line-height: 33px;
 }
+
 /* 
 .cs_portfolio_details .cs_img_show_text.cs_text_style_1 {
     margin-bottom: 50px;

@@ -14,7 +14,64 @@
     <link rel="stylesheet" href="/assets/css/plugins/bootstrap.min.css" />
     <link rel="stylesheet" href="/assets/css/plugins/lightgallery.min.css" />
     <link rel="stylesheet" href="/assets/css/plugins/swiper.min.css" />
-    <link rel="stylesheet" href="/assets/css/style.css" />
+    <link rel="stylesheet" href="/assets/css/style-original.css" />
+    <style>
+        h1 {
+            color: white;
+            font-size: 3rem;
+        }
+
+        .container_hero {
+            display: flex;
+            align-items: center;
+        }
+
+        .static {
+            white-space: nowrap;
+            padding: 25px 0;
+            margin: 0;
+        }
+
+        .wrapper {
+            position: relative;
+            height: 100px;
+            overflow: hidden;
+            width: 5000px;
+        }
+
+        .word {
+            position: absolute;
+            width: 100%;
+            height: 90px;
+            display: flex;
+            align-items: center;
+            margin-bottom: 100px;
+            font-style: italic;
+            padding: 0;
+        }
+
+        .current {
+            transform: translateY(0);
+        }
+
+        .next {
+            transform: translateY(100%);
+        }
+
+        .current, .next{
+            padding: 0;
+        }
+
+        .animate .current {
+            transform: translateY(-100%);
+            transition: transform 0.5s ease;
+        }
+
+        .animate .next {
+            transform: translateY(0);
+            transition: transform 0.5s ease;
+        }
+    </style>
 </head>
 
 <body>
@@ -37,157 +94,59 @@
             </div>
         </div>
     </div>
-    
-    <!-- navbar -->
+
+    <!-- Start Nav bar -->
+    <!-- Start Header Section -->
     <header class="cs_site_header cs_style1 cs_sticky_header cs_site_header_full_width">
         <div class="cs_main_header">
             <div class="container">
                 <div class="cs_main_header_in">
                     <div class="cs_main_header_left">
-                        <a class="cs_site_branding logo-dark" href="index.html">
-                            <img src="assets/img/logo.svg" alt="Logo">
+                        <a class="cs_site_branding logo-dark" href="/">
+                            <img src="assets/img/logos/Type=Logo_whithe.svg" alt="Logo" />
                         </a>
-                        <a class="cs_site_branding logo-white" href="index.html">
-                            <img src="assets/img/Logo_white.png" alt="Logo">
+                        <a class="cs_site_branding logo-white" href="/">
+                            <img src="assets/img/logos/Type=Logo_whithe.svg" alt="Logo" />
                         </a>
                     </div>
                     <div class="cs_main_header_right">
                         <div class="cs_nav cs_medium">
                             <ul class="cs_nav_list">
-                                <li class="menu-item-has-children">
-                                    <a href="index.html">Home</a>
-                                    <ul class="cs_mega_wrapper">
-                                        <li>
-                                            <a href="index.html">Digital Agency</a>
-                                        </li>
-                                        <li>
-                                            <a href="index-dark.html">Digital Agency Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="startup-agency.html">Startup Agency</a>
-                                        </li>
-                                        <li>
-                                            <a href="startup-agency-dark.html">Startup Agency Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="design-studio.html">Design Studio</a>
-                                        </li>
-                                        <li>
-                                            <a href="design-studio-dark.html">Design Studio Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="creative-protfolio.html">Creative Protfolio</a>
-                                        </li>
-                                        <li>
-                                            <a href="creative-protfolio-dark.html">Creative Protfolio Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="marketing-agency.html">Marketing Agency</a>
-                                        </li>
-                                        <li>
-                                            <a href="marketing-agency-dark.html">Marketing Agency Dark</a>
-                                        </li>
-                                    </ul>
-                                <span class="cs_munu_dropdown_toggle"></span></li>
                                 <li>
-                                    <a href="about.html">About</a>
+                                    <a href="/">Home</a>
                                 </li>
                                 <li class="menu-item-has-children">
-                                    <a href="#">Pages</a>
-                                    <ul class="cs_mega_wrapper">
-                                        <li>
-                                            <a href="about.html">About</a>
-                                        </li>
-                                        <li>
-                                            <a href="about-dark.html">About Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="team.html">Team</a>
-                                        </li>
-                                        <li>
-                                            <a href="team-dark.html">Team Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="team-details.html">Team Details</a>
-                                        </li>
-                                        <li>
-                                            <a href="team-details-dark.html">Team Details Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="contact.html">Contact</a>
-                                        </li>
-                                        <li>
-                                            <a href="contact-dark.html">Contact Dark</a>
-                                        </li>
-
-                                        <li>
-                                            <a href="faq.html">Faq</a>
-                                        </li>
-                                        <li>
-                                            <a href="faq-dark.html">Faq Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="error-404-page.html">404 Page</a>
-                                        </li>
-                                        <li>
-                                            <a href="error-404-page-dark.html">404 Page Dark</a>
-                                        </li>
-                                    </ul>
-                                <span class="cs_munu_dropdown_toggle"></span></li>
-                                <li class="menu-item-has-children">
-                                    <a href="service.html">Services</a>
+                                    <a href="#">Qué hacemos</a>
                                     <ul>
                                         <li>
-                                            <a href="service.html">Services</a>
+                                            <a href="#">Thinkers lab</a>
                                         </li>
                                         <li>
-                                            <a href="service-dark.html">Services Dark</a>
+                                            <a href="#">Thinkers drive</a>
                                         </li>
                                         <li>
-                                            <a href="service-details.html">Service Details</a>
-                                        </li>
-                                        <li>
-                                            <a href="service-details-dark.html">Service Details Dark</a>
+                                            <a href="#">Thinkers capacity</a>
                                         </li>
                                     </ul>
-                                <span class="cs_munu_dropdown_toggle"></span></li>
-                                <li class="menu-item-has-children">
-                                    <a href="portfolio.html">Portfolio</a>
-                                    <ul>
-                                        <li>
-                                            <a href="portfolio.html">Portfolio</a>
-                                        </li>
-                                        <li>
-                                            <a href="portfolio-dark.html">Portfolio Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="portfolio-details.html">Portfolio Details</a>
-                                        </li>
-                                        <li>
-                                            <a href="portfolio-details-dark.html">Portfolio Details Dark</a>
-                                        </li>
-                                    </ul>
-                                <span class="cs_munu_dropdown_toggle"></span></li>
-                                <li class="menu-item-has-children">
+                                </li>
+                                <li>
+                                    <a href="portfolio.html">Casos</a>
+                                </li>
+                                <li>
+                                    <a href="service.html">Insights</a>
+                                </li>
+                                <li>
                                     <a href="blog.html">Blog</a>
-                                    <ul>
-                                        <li>
-                                            <a href="blog.html">Blog</a>
-                                        </li>
-                                        <li>
-                                            <a href="blog-dark.html">Blog Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="blog-details.html">Blog Details</a>
-                                        </li>
-                                        <li>
-                                            <a href="blog-details-dark.html">Blog Details Dark</a>
-                                        </li>
-                                    </ul>
-                                <span class="cs_munu_dropdown_toggle"></span></li>
+                                </li>
+                                <li>
+                                    <a href="about.html">Nosotros</a>
+                                </li>
+                                <li>
+                                    <a href="contact.html">Contacto</a>
+                                </li>
 
                             </ul>
-                        <span class="cs_munu_toggle"><span></span></span></div>
+                        </div>
                         <div class="cs_toolbox">
                             <span class="cs_icon_btn">
                                 <span class="cs_icon_btn_in">
@@ -203,160 +162,51 @@
             </div>
         </div>
     </header>
-    <!-- end navbar -->
     <!-- menu -->
     <div class="cs_side_header">
         <button class="cs_close"></button>
         <div class="cs_side_header_overlay"></div>
         <div class="cs_side_header_in">
             <a class="cs_site_branding" href="index.html">
-                <img src="assets/img/Logo_white.png" alt="Logo">
+                <img src="assets/img/logos/Type=Logo_whithe.svg" alt="Logo" />
             </a>
             <div class="row align-items-end">
                 <div class="col-7">
                     <div class="cs_box_one">
                         <div class="cs_nav_black_section cs_font_changes">
                             <ul>
-                                <li class="menu-item-has-black-section cs_style_1">
+                                <li class="cs_style_1">
                                     <a href="index.html">Home</a>
+                                </li>
+                                <li class="menu-item-has-black-section cs_style_1">
+                                    <a href="#">Qué hacemos</a>
                                     <ul>
                                         <li>
-                                            <a href="index.html">Digital Agency</a>
+                                            <a href="#">thinkers lab</a>
                                         </li>
                                         <li>
-                                            <a href="index-dark.html">Digital Agency Dark</a>
+                                            <a href="#">thinkers drive</a>
                                         </li>
                                         <li>
-                                            <a href="startup-agency.html">Startup Agency</a>
-                                        </li>
-                                        <li>
-                                            <a href="startup-agency-dark.html">Startup Agency Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="design-studio.html">Design Studio</a>
-                                        </li>
-                                        <li>
-                                            <a href="design-studio-dark.html">Design Studio Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="creative-protfolio.html">Creative Protfolio</a>
-                                        </li>
-                                        <li>
-                                            <a href="creative-protfolio-dark.html">Creative Protfolio Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="marketing-agency.html">Marketing Agency</a>
-                                        </li>
-                                        <li>
-                                            <a href="marketing-agency-dark.html">Marketing Agency Dark</a>
+                                            <a href="#">thinkers capacity</a>
                                         </li>
                                     </ul>
-                                <span class="cs_munu_dropdown_toggle_1"></span></li>
-
-                                <li class="menu-item-has-black-section cs_style_1">
-                                    <a href="service.html">Services</a>
-                                    <ul>
-                                        <li>
-                                            <a href="service.html">Services</a>
-                                        </li>
-                                        <li>
-                                            <a href="service-dark.html">Services Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="service-details.html">Service Details</a>
-                                        </li>
-                                        <li>
-                                            <a href="service-details-dark.html">Service Details Dark</a>
-                                        </li>
-                                    </ul>
-                                <span class="cs_munu_dropdown_toggle_1"></span></li>
-                                <li class="menu-item-has-black-section cs_style_1">
-                                    <a href="portfolio.html">Portfolio</a>
-                                    <ul>
-                                        <li>
-                                            <a href="portfolio.html">Portfolio</a>
-                                        </li>
-                                        <li>
-                                            <a href="portfolio-dark.html">Portfolio Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="portfolio-details.html">Portfolio Details</a>
-                                        </li>
-                                        <li>
-                                            <a href="portfolio-details-dark.html">Portfolio Details Dark</a>
-                                        </li>
-                                    </ul>
-                                <span class="cs_munu_dropdown_toggle_1"></span></li>
-                                <li class="menu-item-has-black-section cs_style_1">
+                                </li>
+                                <li class="cs_style_1">
+                                    <a href="portfolio.html">casos</a>
+                                </li>
+                                <li class="cs_style_1">
+                                    <a href="service.html">Insights</a>
+                                </li>
+                                <li class="cs_style_1">
                                     <a href="blog.html">Blog</a>
-                                    <ul>
-                                        <li>
-                                            <a href="blog.html">Blog</a>
-                                        </li>
-                                        <li>
-                                            <a href="blog-dark.html">Blog Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="blog-details.html">Blog Details</a>
-                                        </li>
-                                        <li>
-                                            <a href="blog-details-dark.html">Blog Details Dark</a>
-                                        </li>
-                                    </ul>
-                                <span class="cs_munu_dropdown_toggle_1"></span></li>
-                                <li class="menu-item-has-black-section cs_style_1">
-                                    <a href="#">Pages</a>
-                                    <ul>
-                                        <li>
-                                            <a href="about.html">About</a>
-                                        </li>
-                                        <li>
-                                            <a href="about-dark.html">About Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="team.html">Team</a>
-                                        </li>
-                                        <li>
-                                            <a href="team-dark.html">Team Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="team-details.html">Team Details</a>
-                                        </li>
-                                        <li>
-                                            <a href="team-details-dark.html">Team Details Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="contact.html">Contact</a>
-                                        </li>
-                                        <li>
-                                            <a href="contact-dark.html">Contact Dark</a>
-                                        </li>
-
-                                        <li>
-                                            <a href="faq.html">Faq</a>
-                                        </li>
-                                        <li>
-                                            <a href="faq-dark.html">Faq Dark</a>
-                                        </li>
-                                        <li>
-                                            <a href="error-404-page.html">404 Page</a>
-                                        </li>
-                                        <li>
-                                            <a href="error-404-page-dark.html">404 Page Dark</a>
-                                        </li>
-                                    </ul>
-                                <span class="cs_munu_dropdown_toggle_1"></span></li>
-                                <li class="menu-item-has-black-section cs_style_1">
-                                    <a href="about.html">About</a>
-                                    <ul>
-                                        <li>
-                                            <a href="about.html">About</a>
-                                        </li>
-                                        <li>
-                                            <a href="about-dark.html">About Dark</a>
-                                        </li>
-                                    </ul>
-                                <span class="cs_munu_dropdown_toggle_1"></span></li>
+                                </li>
+                                <li class="cs_style_1">
+                                    <a href="about.html">nosotros</a>
+                                </li>
+                                <li class="cs_style_1">
+                                    <a href="contact.html">contacto</a>
+                                </li>
                             </ul>
                         </div>
                     </div>
@@ -365,19 +215,29 @@
                     <div class="cs_box_two">
                         <div>
                             <p>
-                                <svg width="14" height="18" viewBox="0 0 14 19" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M7 0.0195312C3.14027 0.0195312 0 3.01027 0 6.68621C0 7.78973 0.289693 8.88387 0.840408 9.85434L6.6172 17.8047C6.69411 17.9373 6.84065 18.0195 7 18.0195C7.15935 18.0195 7.30589 17.9373 7.3828 17.8047L13.1617 9.85105C13.7103 8.88387 14 7.78969 14 6.68617C14 3.01027 10.8597 0.0195312 7 0.0195312ZM7 10.0195C5.07014 10.0195 3.50002 8.52418 3.50002 6.68621C3.50002 4.84824 5.07014 3.35289 7 3.35289C8.92986 3.35289 10.5 4.84824 10.5 6.68621C10.5 8.52418 8.92986 10.0195 7 10.0195Z" fill="white"></path>
+                                <svg width="14" height="18" viewBox="0 0 14 19" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M7 0.0195312C3.14027 0.0195312 0 3.01027 0 6.68621C0 7.78973 0.289693 8.88387 0.840408 9.85434L6.6172 17.8047C6.69411 17.9373 6.84065 18.0195 7 18.0195C7.15935 18.0195 7.30589 17.9373 7.3828 17.8047L13.1617 9.85105C13.7103 8.88387 14 7.78969 14 6.68617C14 3.01027 10.8597 0.0195312 7 0.0195312ZM7 10.0195C5.07014 10.0195 3.50002 8.52418 3.50002 6.68621C3.50002 4.84824 5.07014 3.35289 7 3.35289C8.92986 3.35289 10.5 4.84824 10.5 6.68621C10.5 8.52418 8.92986 10.0195 7 10.0195Z"
+                                        fill="white"></path>
                                 </svg>
-                                <span class="ms-2">46 JOHN ST TORONTO ON <br>
+                                <span class="ms-2">46 JOHN ST TORONTO ON <br />
                                     &nbsp; &nbsp; &nbsp; &nbsp; M5V 3W2</span>
                             </p>
 
                             <h4 class="cs_phone_number">
                                 <a href="tel:(406)555-0120">
-                                    <svg width="35" height="35" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M13.6837 11.9266C13.0957 11.3461 12.3616 11.3461 11.7773 11.9266C11.3316 12.3686 10.8859 12.8105 10.4477 13.26C10.3278 13.3836 10.2267 13.4098 10.0806 13.3274C9.79225 13.1701 9.48513 13.0427 9.20797 12.8704C7.91581 12.0577 6.8334 11.0127 5.87458 9.83668C5.39891 9.2524 4.97568 8.62692 4.6798 7.92279C4.61987 7.78046 4.63111 7.68683 4.74721 7.57072C5.19292 7.14 5.62738 6.69805 6.06559 6.25609C6.67609 5.64185 6.67609 4.92273 6.06185 4.30474C5.71353 3.95268 5.3652 3.6081 5.01688 3.25604C4.65733 2.89648 4.30151 2.53318 3.93821 2.17736C3.35018 1.60432 2.61609 1.60432 2.03181 2.18111C1.58236 2.62306 1.15164 3.07626 0.694705 3.51072C0.271476 3.91148 0.0579884 4.40212 0.0130438 4.97517C-0.0581186 5.90777 0.17035 6.78794 0.492454 7.64563C1.15164 9.42095 2.15541 10.9978 3.37266 12.4435C5.01688 14.3986 6.97947 15.9454 9.27539 17.0615C10.3091 17.5634 11.3803 17.9492 12.5451 18.0129C13.3466 18.0578 14.0433 17.8556 14.6013 17.2301C14.9834 16.8031 15.4141 16.4136 15.8186 16.0053C16.4178 15.3986 16.4216 14.6645 15.8261 14.0652C15.1145 13.3499 14.3991 12.6382 13.6837 11.9266Z" fill="white"></path>
-                                        <path d="M12.9672 8.93825L14.3493 8.70229C14.132 7.4326 13.5328 6.28277 12.6227 5.36889C11.6601 4.40633 10.4428 3.79957 9.10199 3.6123L8.90723 5.00184C9.9447 5.14791 10.8885 5.61609 11.6339 6.36142C12.338 7.06555 12.7987 7.95696 12.9672 8.93825Z" fill="white"></path>
-                                        <path d="M15.1294 2.93344C13.5338 1.33791 11.5151 0.330398 9.28656 0.0195312L9.0918 1.40907C11.0169 1.67874 12.7623 2.55141 14.1406 3.92597C15.4477 5.23311 16.3054 6.88483 16.6163 8.70134L17.9983 8.46538C17.635 6.36047 16.6425 4.45033 15.1294 2.93344Z" fill="white"></path>
+                                    <svg width="35" height="35" viewBox="0 0 18 19" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M13.6837 11.9266C13.0957 11.3461 12.3616 11.3461 11.7773 11.9266C11.3316 12.3686 10.8859 12.8105 10.4477 13.26C10.3278 13.3836 10.2267 13.4098 10.0806 13.3274C9.79225 13.1701 9.48513 13.0427 9.20797 12.8704C7.91581 12.0577 6.8334 11.0127 5.87458 9.83668C5.39891 9.2524 4.97568 8.62692 4.6798 7.92279C4.61987 7.78046 4.63111 7.68683 4.74721 7.57072C5.19292 7.14 5.62738 6.69805 6.06559 6.25609C6.67609 5.64185 6.67609 4.92273 6.06185 4.30474C5.71353 3.95268 5.3652 3.6081 5.01688 3.25604C4.65733 2.89648 4.30151 2.53318 3.93821 2.17736C3.35018 1.60432 2.61609 1.60432 2.03181 2.18111C1.58236 2.62306 1.15164 3.07626 0.694705 3.51072C0.271476 3.91148 0.0579884 4.40212 0.0130438 4.97517C-0.0581186 5.90777 0.17035 6.78794 0.492454 7.64563C1.15164 9.42095 2.15541 10.9978 3.37266 12.4435C5.01688 14.3986 6.97947 15.9454 9.27539 17.0615C10.3091 17.5634 11.3803 17.9492 12.5451 18.0129C13.3466 18.0578 14.0433 17.8556 14.6013 17.2301C14.9834 16.8031 15.4141 16.4136 15.8186 16.0053C16.4178 15.3986 16.4216 14.6645 15.8261 14.0652C15.1145 13.3499 14.3991 12.6382 13.6837 11.9266Z"
+                                            fill="white"></path>
+                                        <path
+                                            d="M12.9672 8.93825L14.3493 8.70229C14.132 7.4326 13.5328 6.28277 12.6227 5.36889C11.6601 4.40633 10.4428 3.79957 9.10199 3.6123L8.90723 5.00184C9.9447 5.14791 10.8885 5.61609 11.6339 6.36142C12.338 7.06555 12.7987 7.95696 12.9672 8.93825Z"
+                                            fill="white"></path>
+                                        <path
+                                            d="M15.1294 2.93344C13.5338 1.33791 11.5151 0.330398 9.28656 0.0195312L9.0918 1.40907C11.0169 1.67874 12.7623 2.55141 14.1406 3.92597C15.4477 5.23311 16.3054 6.88483 16.6163 8.70134L17.9983 8.46538C17.635 6.36047 16.6425 4.45033 15.1294 2.93344Z"
+                                            fill="white"></path>
                                     </svg><span class="ms-2">(406)555-0120</span></a>
                             </h4>
 
@@ -388,9 +248,10 @@
                                 <li><a href="https://dribbble.com/">Dribbble</a></li>
                             </ul>
 
-                            <hr class="mt-2 me-5 mb-2">
+                            <hr class="mt-2 me-5 mb-2" />
                             <h2>
-                                <a href="mailto:info@email.com" class="cs_primary_font cs_text_btn"><span class="cs_black">info@email.com</span></a>
+                                <a href="mailto:info@email.com" class="cs_primary_font cs_text_btn"><span
+                                        class="cs_black">info@email.com</span></a>
                             </h2>
                         </div>
                     </div>
@@ -399,90 +260,48 @@
         </div>
     </div>
     <!-- end menu -->
+    <!-- End Header Section -->
+    <!-- End Nav bar -->
 
     <div id="scrollsmoother-container">
 
         <!-- Start hero nuevo -->
         <section>
-            <div class="cs_hero cs_style2">
+            <div class="cs_hero cs_style2 cs_hero_home_centered">
 
-                 <!-- Imagen de fondo -->
-                <div class="cs_hero_bg cs_bg cs_parallax_bg" data-src="/assets/img/hero.jpg"></div>
-               
-                <!-- <div class="textupdowns">
-                    <div class="cs_left_text">
-                        <span class="cs_arrow">
-                            <svg width="19" height="13" viewBox="0 0 19 13" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M18.5303 7.03033C18.8232 6.73744 18.8232 6.26256 18.5303 5.96967L13.7574 1.1967C13.4645 0.903806 12.9896 0.903806 12.6967 1.1967C12.4038 1.48959 12.4038 1.96447 12.6967 2.25736L16.9393 6.5L12.6967 10.7426C12.4038 11.0355 12.4038 11.5104 12.6967 11.8033C12.9896 12.0962 13.4645 12.0962 13.7574 11.8033L18.5303 7.03033ZM0 7.25H18V5.75H0V7.25Z"
-                                    fill="currentColor"></path>
-                            </svg></span>
-                        <p>SCROLL DOWN</p>
-                    </div>
-                </div> -->
-
+                <!-- Imagen de fondo -->
+                <div class="cs_hero_bg cs_bg cs_parallax_bg" data-src="/assets/img/hero2.png"></div>
                 <div class="container">
                     <div class="cs_hero_text">
-                        <div class="anim_banner_text_left">
-                            <h1 class="cs_hero_title cs_hero_title_lg">Transformación que ocurre.</h1>
-                        </div>
-                        <div class="anim_banner_text_right">
-                            <h1 class="cs_hero_title cs_hero_title_lg">Y se sostiene.</h1>
+                        <div class="container_hero">
+                            <h1 class="static">Contigo&nbsp;</h1>
+                            <div class="wrapper">
+                                <h1 class="word current">innovamos</h1>
+                                <h1 class="word next">reimaginamos</h1>
+                            </div>
                         </div>
                         <div class="cs_height_50 cs_height_lg_50"></div>
                         <div class="cs_hero_subtitle">
-                            <div class="anim_subtext">
-                                <p class="cs_hero_mini_details">
-                                    Pensar no es suficiente. Ejecutar sin foco no funciona. Y transformar sin
-                                    construir
-                                    capacidades no perdura.
-                                    <br>
-                                    En Thinkers Co. acompañamos a las organizaciones a adaptar su negocio a los
-                                    nuevos
-                                    desafíos de la tecnología, los mercados y las personas.
-                                </p>
-                            </div>
                             <div class="cs_section_heading_right cs_btn_anim">
                                 <div class="cs_hero_actions">
-                                        <div class="cs_hero_btn_wrap">
-                                            <a href="contacto.html" class="btn btn_primary margin_0">
-                                                <span>Contáctanos</span>
-                                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
-                                                    xmlns="http://www.w3.org/2000/svg">
-                                                    <path d="M15 18L21 12L15 6" stroke="#F5F7FA" stroke-width="2"
-                                                        stroke-linecap="square" />
-                                                    <path d="M3 12H20" stroke="#F5F7FA" stroke-width="2"
-                                                        stroke-linecap="square" />
-                                                    <path d="M21 12H20" stroke="#F5F7FA" stroke-width="2"
-                                                        stroke-linecap="round" />
-                                                </svg>
-                                            </a>
-                                        </div>
-                                        <div class="cs_hero_btn_wrap">
-                                            <a href="que-hacemos.html" class="margin_0 btn btn_secondary">
-                                                <span>Cómo ayudamos</span>
-                                                <svg width="25" height="25" viewBox="0 0 32 32" fill="none"
-                                                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                                    <polyline points="26 18 26 7 6 7 6 18" stroke="currentColor"
-                                                        stroke-width="2" stroke-linecap="round"
-                                                        stroke-linejoin="round" />
-                                                    <polygon points="29 25 3 25 5 21 27 21" stroke="currentColor"
-                                                        stroke-width="2" stroke-linejoin="round" />
-                                                </svg>
-                                            </a>
-                                        </div>
+                                    <div class="cs_hero_btn_wrap">
+                                        <a href="contacto.html" class="btn btn_primary2 margin_0">
+                                            <span>Contactar</span>
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M15 18L21 12L15 6" stroke="#2A3138" stroke-width="2"
+                                                    stroke-linecap="square" />
+                                                <path d="M3 12H20" stroke="#2A3138" stroke-width="2"
+                                                    stroke-linecap="square" />
+                                                <path d="M21 12H20" stroke="#2A3138" stroke-width="2"
+                                                    stroke-linecap="round" />
+                                            </svg>
+                                        </a>
                                     </div>
+                                </div>
                             </div>
                         </div>
                     </div>
-                </div>
-                <div class="cs_right_text">
-                    <p class="colorChanegs t1">Agencia de diseño y transformación</p>
-                    <!-- 
-                    <p class="colorChanegs t2">Behance</p>
-                    <p class="colorChanegs t3">Dribbble</p> 
-                    -->
                 </div>
             </div>
         </section>
@@ -1618,6 +1437,35 @@
     <script src="assets/js/plugins/ScrollSmoother.min.js"></script>
     <script src="assets/js/plugins/gsap.min.js"></script>
     <script src="assets/js/main.js"></script>
+
+    <script>
+        const words = ["innovamos", "reimaginamos", "pensamos"];
+
+        let index = 0;
+
+        const wrapper = document.querySelector(".wrapper");
+        const current = document.querySelector(".current");
+        const next = document.querySelector(".next");
+
+        setInterval(() => {
+            const nextIndex = (index + 1) % words.length;
+
+            next.textContent = words[nextIndex];
+
+            wrapper.classList.add("animate");
+
+            setTimeout(() => {
+                current.textContent = words[nextIndex];
+
+                wrapper.classList.remove("animate");
+
+                void wrapper.offsetWidth;
+
+                index = nextIndex;
+            }, 500);
+
+        }, 2000);
+    </script>
 </body>
 
 </html>
