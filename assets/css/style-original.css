@@ -6179,6 +6179,95 @@ a:hover {
   14. Card
 ----------------------------------------------------------------*/
 
+.caja_imagen {
+    aspect-ratio: 4 / 3;
+    width: 450px; /* o el alto que quieras fijo */
+    overflow: hidden;
+    position: relative;
+}
+
+.caja_imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* evita deformaciones */
+    transition: transform 0.8s ease;
+}
+
+/* Hover desde el link */
+.tarjeta_link:hover .caja_imagen img {
+    transform: scale(1.1); /* zoom suave */
+}
+
+.tarjeta .texto {
+    width: 100%;
+    height: auto;
+    padding: 40px 40px 20px 50px;
+    color: var(--common-color-black);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+
+}
+
+.tarjeta h4{
+    font-weight: 300;
+}
+
+.tarjeta p{
+    margin: 0;
+}
+
+.tarjeta .cs_card_link_wrap.cs_card_link{
+    text-align: end;
+    background-color: var(--accent-color);
+    padding: 15px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.tarjeta_link{
+    display: flex;
+    position: relative;
+    text-decoration: none;
+}
+
+.tarjeta_link:hover{
+    color: inherit;
+}
+
+/* Capa animada */
+.texto::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--accent-color);
+    z-index: -1;
+
+    transform: scaleX(0);
+    transform-origin: right; /* empieza desde la derecha */
+    transition: transform 0.5s ease;
+}
+
+/* Entra desde la derecha */
+.tarjeta_link:hover .texto::before {
+    transform: scaleX(1);
+    transform-origin: right;
+}
+
+/* Sale hacia la derecha */
+.tarjeta_link .texto::before {
+    transform-origin: right;
+}
+
+.cs_card_link svg {
+    transition: transform 0.5s ease;
+}
+
+/* Hover en el link */
+.tarjeta_link:hover .cs_card_link svg {
+    transform: rotate(45deg); /* ajusta el ángulo según tu icono */
+}
+
 .cs_card.cs_style_1 {
     display: flex;
     position: relative;

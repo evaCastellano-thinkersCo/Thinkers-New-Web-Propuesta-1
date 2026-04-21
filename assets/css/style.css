@@ -3988,7 +3988,7 @@ input:-webkit-autofill {
 }
 
 .cs_gescout_show.cs_color_1 .cs_nav_list.cs_color_1 {
-    color: var(--common-color-black) !important;
+    color: var(--common-color-black);
 }
 
 .cs_gescout_show.cs_color_1 .cs_nav_list.cs_color_1 .menu-item-has-children.cs_changes_color_1>a {
@@ -4118,6 +4118,10 @@ input:-webkit-autofill {
 
     .cs_nav .cs_nav_list>li.menu-item-has-children>a {
         position: relative;
+    }
+
+    .cs_main_header_right {
+        color: var(--common-color-white);
     }
 
     .cs_nav .cs_nav_list>li.menu-item-has-children>a::after {
@@ -6251,6 +6255,155 @@ a:hover {
   14. Card
 ----------------------------------------------------------------*/
 
+.tarjeta {
+    height: 250px;
+}
+
+.caja_imagen {
+    aspect-ratio: 4 / 3;
+    width: 450px;
+    /* o el alto que quieras fijo */
+    overflow: hidden;
+    position: relative;
+}
+
+.caja_imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* evita deformaciones */
+    transition: transform 0.8s ease;
+}
+
+/* Hover desde el link */
+.tarjeta_link:hover .caja_imagen img {
+    transform: scale(1.1);
+    /* zoom suave */
+}
+
+.tarjeta .texto {
+    width: 100%;
+    height: auto;
+    padding: 0 60px;
+    color: var(--common-color-black);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tarjeta h4 {
+    font-weight: 300;
+}
+
+.tarjeta p {
+    margin: 0;
+}
+
+.tarjeta a {
+    border: 1px solid var(--gray-200);
+    height: 100%;
+}
+
+.tarjeta .cs_card_link_wrap.cs_card_link {
+    text-align: end;
+    background-color: var(--accent-color);
+    padding: 15px;
+    display: flex;
+    align-items: flex-end;
+}
+
+@media screen and (max-width: 767px) {
+    .tarjeta_link {
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .tarjeta {
+        height: 700px;
+    }
+
+    .tarjeta a {
+        height: 100%;
+    }
+
+    .caja_imagen {
+        width: 100%;
+    }
+
+    .tarjeta .cs_card_link_wrap.cs_card_link {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+    }
+
+    .tarjeta a:active{
+        background-color: var(--accent-color);
+    }
+
+    /* Capa animada */
+    .texto::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        transform: scaleX(0);
+        transform-origin: right;
+        transition: transform 0.8s ease;
+    }
+
+    .tarjeta_link:hover .texto::before {
+        transform: scaleX(1);
+        transform-origin: right;
+    }
+
+    .tarjeta_link .texto::before {
+        transform-origin: right;
+    }
+}
+
+.tarjeta_link {
+    display: flex;
+    position: relative;
+    text-decoration: none;
+}
+
+.tarjeta_link:hover {
+    color: inherit;
+}
+
+@media screen and (min-width: 767px) {
+/* Capa animada */
+.texto::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--accent-color);
+    z-index: -1;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.8s ease;
+}
+
+.tarjeta_link:hover .texto::before {
+    transform: scaleX(1);
+    transform-origin: right;
+}
+
+.tarjeta_link .texto::before {
+    transform-origin: right;
+}
+}
+.cs_card_link svg {
+    transition: transform 0.8s ease;
+}
+
+.tarjeta_link:hover .cs_card_link svg {
+    transform: rotate(45deg);
+}
+
 .cs_card.cs_style_1 {
     display: flex;
     position: relative;
@@ -6284,7 +6437,7 @@ a:hover {
 .cs_card.cs_style_1 .cs_card_left {
     flex: none;
     width: 26%;
-    padding-right: 25px;
+    height: 100%;
 }
 
 .cs_card.cs_style_1 .cs_card_right {
